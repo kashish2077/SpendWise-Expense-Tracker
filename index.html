@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <h1>SpendWise</h1>
+    <p>Manage your money. Understand your spending.</p>
+
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+</header>
+
+    <main>
+
+       <section class="dashboard">
+
+    <h2>Dashboard</h2>
+
+    <div class="total-box">
+        <p>Total Expenses</p>
+        <h1>₹<span id="totalAmount">0</span></h1>
+    </div>
+
+</section>
+<section class="analytics">
+
+    <h2>Expense Analytics</h2>
+
+    <div class="chart-container">
+        <canvas id="expenseChart"></canvas>
+    </div>
+
+</section>
+<section class="monthly-history">
+
+    <h2>Monthly Expense History</h2>
+
+    <label for="historyMonth">Select Month:</label>
+
+    <input type="month" id="historyMonth">
+
+    <div class="history-details">
+        <p>Total Spent This Month:</p>
+        <h2>₹<span id="historyTotal">0</span></h2>
+    </div>
+
+</section>
+<section class="spending-insights">
+
+    <h2>Spending Insights</h2>
+
+    <div class="insight-card">
+        <p>Highest Spending Category</p>
+        <h3 id="highestCategory">-</h3>
+    </div>
+
+    <div class="insight-card">
+        <p>Largest Expense</p>
+        <h3 id="largestExpense">-</h3>
+    </div>
+
+    <div class="insight-card">
+        <p>Average Expense</p>
+        <h3>₹<span id="averageExpense">0</span></h3>
+    </div>
+
+    <p id="spendingSummary"></p>
+
+</section>
+<section class="budget">
+
+    <h2>Monthly Budget</h2>
+
+    <input
+        type="number"
+        id="budgetAmount"
+        placeholder="Enter your monthly budget"
+        min="1"
+    >
+
+    <button id="setBudget">Set Budget</button>
+
+    <div class="budget-details">
+        <p>Monthly Budget: ₹<span id="budgetDisplay">0</span></p>
+
+        <p>Total Spent: ₹<span id="monthlySpent">0</span></p>
+
+        <p>Remaining: ₹<span id="remainingBudget">0</span></p>
+    </div>
+<div class="progress-container">
+    <div id="budgetProgress" class="progress-bar"></div>
+</div>
+
+<p id="budgetPercentage">0% used</p>
+
+    <p id="budgetMessage"></p>
+
+</section>
+        <section class="expense-form">
+
+    <h2>Add New Expense</h2>
+
+    <form id="expenseForm">
+
+        <input
+            type="text"
+            id="expenseName"
+            placeholder="Expense Name"
+            required
+        >
+
+        <input
+            type="number"
+            id="expenseAmount"
+            placeholder="Amount (₹)"
+            min="1"
+            required
+        >
+
+        <select id="expenseCategory" required>
+            <option value="">Select Category</option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Education">Education</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <input
+            type="date"
+            id="expenseDate"
+            required
+        >
+
+        <button type="submit">Add Expense</button>
+
+    </form>
+
+</section>
+
+        <section class="expense-list">
+
+    <h2>Recent Expenses</h2>
+
+<select id="filterCategory">
+    <option value="All">All Categories</option>
+    <option value="Food">Food</option>
+    <option value="Travel">Travel</option>
+    <option value="Shopping">Shopping</option>
+    <option value="Education">Education</option>
+    <option value="Other">Other</option>
+</select>
+
+<input
+    type="text"
+    id="searchExpense"
+    placeholder="Search expenses..."
+>
+<button id="exportCSV">Download Expenses (CSV)</button>
+<ul id="expenseList"></ul>
+</section>
+    </main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

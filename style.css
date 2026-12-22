@@ -1,0 +1,481 @@
+/* GENERAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F3ED;
+    color: #41483F;
+}
+
+/* HEADER */
+
+header {
+    background-color: #FFFEFA;
+    padding: 25px 8%;
+    border-bottom: 1px solid #E8E5DC;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #465B4B;
+}
+
+header p {
+    margin-top: 8px;
+    color: #898D82;
+}
+
+/* MAIN */
+
+main {
+    width: 84%;
+    margin: 35px auto;
+}
+
+/* CARDS */
+
+.dashboard,
+.expense-form,
+.expense-list,
+.analytics {
+    background-color: #FFFEFA;
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(70, 91, 75, 0.06);
+}
+
+/* HEADINGS */
+
+h2 {
+    color: #465B4B;
+    margin-bottom: 18px;
+}
+
+/* TOTAL EXPENSE */
+
+.total-box {
+    margin-top: 20px;
+    padding: 25px;
+    background-color: #E8EEE5;
+    border-radius: 12px;
+}
+
+.total-box p {
+    color: #71816E;
+    margin-bottom: 10px;
+}
+
+.total-box h1 {
+    color: #465B4B;
+    font-size: 34px;
+}
+
+/* FORM */
+
+#expenseForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#expenseForm input,
+#expenseForm select,
+#filterCategory {
+    padding: 13px;
+    border: 1px solid #E5E1D8;
+    border-radius: 8px;
+    background-color: #FBFAF6;
+    color: #41483F;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #879B83;
+}
+
+/* BUTTON */
+
+#expenseForm button {
+    padding: 13px;
+    background-color: #879B83;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#expenseForm button:hover {
+    background-color: #465B4B;
+}
+
+/* EXPENSE LIST */
+
+#expenseList {
+    list-style: none;
+}
+
+#expenseList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 16px;
+    border-bottom: 1px solid #EEECE5;
+}
+
+/* DELETE BUTTON */
+
+#expenseList button {
+    background-color: #D9AAA2;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#expenseList button:hover {
+    background-color: #C58E85;
+}
+
+/* FILTER */
+
+#filterCategory {
+    margin-bottom: 18px;
+}
+/* SEARCH BOX */
+
+#searchExpense {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #E5E1D8;
+    border-radius: 8px;
+    background-color: #FBFAF6;
+    color: #41483F;
+    font-size: 14px;
+}
+
+#searchExpense:focus {
+    outline: none;
+    border-color: #879B83;
+}
+
+/* ANALYTICS */
+
+.analytics h2 {
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    margin: 20px auto;
+}
+
+/* HOVER EFFECT */
+
+.dashboard,
+.expense-form,
+.expense-list,
+.analytics {
+    transition: transform 0.3s ease;
+}
+
+.dashboard:hover,
+.expense-form:hover,
+.expense-list:hover,
+.analytics:hover {
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    main {
+        width: 92%;
+    }
+
+    header {
+        padding: 20px 4%;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .dashboard,
+    .expense-form,
+    .expense-list,
+    .analytics {
+        padding: 20px;
+    }
+
+    .total-box h1 {
+        font-size: 27px;
+    }
+
+}
+/* MONTHLY BUDGET */
+
+.budget {
+    background-color: #FFFEFA;
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(70, 91, 75, 0.06);
+}
+
+.budget input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E5E1D8;
+    border-radius: 8px;
+    background-color: #FBFAF6;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.budget button {
+    width: 100%;
+    padding: 13px;
+    background-color: #879B83;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.budget button:hover {
+    background-color: #465B4B;
+}
+
+.budget-details {
+    margin-top: 22px;
+    line-height: 2.2;
+    color: #465B4B;
+}
+
+#budgetMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* EXPORT BUTTON */
+
+#exportCSV {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    background-color: #465B4B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#exportCSV:hover {
+    background-color: #879B83;
+}
+/* DARK MODE BUTTON */
+
+#darkModeToggle {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #879B83;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#darkModeToggle:hover {
+    background-color: #465B4B;
+}
+/* DARK MODE THEME */
+
+body.dark-mode {
+    background-color: #202923;
+    color: #E8EEE5;
+}
+
+body.dark-mode header {
+    background-color: #29352D;
+    border-color: #3D4B40;
+}
+
+body.dark-mode header h1,
+body.dark-mode h2 {
+    color: #C5D6C1;
+}
+
+body.dark-mode header p {
+    color: #AAB5A7;
+}
+
+body.dark-mode .dashboard,
+body.dark-mode .expense-form,
+body.dark-mode .expense-list,
+body.dark-mode .analytics,
+body.dark-mode .budget {
+    background-color: #29352D;
+}
+
+body.dark-mode .total-box {
+    background-color: #35463A;
+}
+
+body.dark-mode .total-box h1,
+body.dark-mode .budget-details {
+    color: #D5E3D0;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background-color: #354139;
+    color: white;
+    border-color: #526454;
+}
+
+body.dark-mode #expenseList li {
+    border-color: #465449;
+}
+
+body.dark-mode #budgetMessage {
+    color: #C5D6C1;
+}
+/* MONTHLY EXPENSE HISTORY */
+
+.monthly-history {
+    background-color: #FFFEFA;
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(70, 91, 75, 0.06);
+}
+
+.monthly-history input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    border: 1px solid #E5E1D8;
+    border-radius: 8px;
+    background-color: #FBFAF6;
+    color: #41483F;
+}
+
+.history-details {
+    margin-top: 22px;
+    padding: 18px;
+    background-color: #E8EEE5;
+    border-radius: 10px;
+}
+
+.history-details h2 {
+    margin-top: 10px;
+    font-size: 28px;
+}
+
+/* DARK MODE */
+
+body.dark-mode .monthly-history {
+    background-color: #29352D;
+}
+
+body.dark-mode .history-details {
+    background-color: #35463A;
+}
+
+body.dark-mode .history-details p {
+    color: #D5E3D0;
+}
+/* SPENDING INSIGHTS */
+
+.spending-insights {
+    background-color: #FFFEFA;
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(70, 91, 75, 0.06);
+}
+
+.insight-card {
+    background-color: #E8EEE5;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.insight-card p {
+    color: #71816E;
+    margin-bottom: 8px;
+}
+
+.insight-card h3 {
+    color: #465B4B;
+    font-size: 22px;
+}
+
+#spendingSummary {
+    margin-top: 15px;
+    color: #71816E;
+    line-height: 1.6;
+}
+
+/* DARK MODE */
+
+body.dark-mode .spending-insights {
+    background-color: #29352D;
+}
+
+body.dark-mode .insight-card {
+    background-color: #35463A;
+}
+
+body.dark-mode .insight-card p,
+body.dark-mode .insight-card h3,
+body.dark-mode #spendingSummary {
+    color: #D5E3D0;
+}
+/* Budget Progress Bar */
+
+.progress-container {
+    display: block;
+    width: 100%;
+    height: 18px;
+    background-color: #DDE5D9;
+    border: 1px solid #879B83;
+    border-radius: 20px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    display: block;
+    width: 0%;
+    height: 100%;
+    background-color: #879B83;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#budgetPercentage {
+    display: block;
+    font-size: 14px;
+    margin-top: 8px;
+    color: #465B4B;
+}
